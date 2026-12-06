@@ -1,0 +1,13 @@
+### Dev Tools ###
+node_modules/
+build/
+artifacts/
+cache/
+cache_forge/
+out/
+research/
+reports/
+.understand-anything/
+
+.DS_STORE
+.pnpm-store/

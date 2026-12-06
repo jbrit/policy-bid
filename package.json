@@ -1,0 +1,14 @@
+{
+  "name": "policybid",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PolicyBid: Autonomous Treasury Bidding Fleet on Uniswap CCA v2.1.0, Bloxchain GuardController, and ENSv2 Turnstile",
+  "scripts": {
+    "test:contracts": "forge test --root contracts -vv",
+    "anvil": "anvil --hardfork osaka --port 8545",
+    "deploy:local": "forge script contracts/script/DeployPolicyBid.s.sol:DeployPolicyBid --root contracts --rpc-url http://127.0.0.1:8545 --broadcast",
+    "agent:dev": "pnpm --filter policybid-agent dev",
+    "demo:cli": "pnpm --filter policybid-agent demo",
+    "web:dev": "pnpm --filter policybid-web dev"
+  }
+}
